@@ -15,4 +15,4 @@
 🧪 **[羽测 FeatherEval](https://github.com/Enzo0407/FeatherEval)**  
 在本机运行的开源评测工具，用同一组任务对比两个版本的回复和工具调用。
 
-🌐 [个人网站预览](assets/portfolio.png) · ✉️ [联系我](mailto:mugr0407@163.com)
+🌐 [个人网站](https://enzo0407.github.io/) · ✉️ [联系我](mailto:mugr0407@163.com)
