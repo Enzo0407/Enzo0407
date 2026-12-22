@@ -12,7 +12,7 @@
 智能工程，不是我的最终追求。  
 它们只是承载我需求、思考与创意的工具，是我把想法变成现实的方式。
 
+🌐 [个人网站](https://enzo0407.github.io/) · ✉️ [联系我](mailto:mugr0407@163.com)
+
 🧪 **[羽测 FeatherEval](https://github.com/Enzo0407/FeatherEval)**  
 在本机运行的开源评测工具，用同一组任务对比两个版本的回复和工具调用。
-
-🌐 [个人网站](https://enzo0407.github.io/) · ✉️ [联系我](mailto:mugr0407@163.com)
